@@ -1,4 +1,4 @@
-# install Docker
+# Install Docker
 ## objective
 ## progress
 ## conclusion and outlook
