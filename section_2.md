@@ -4,8 +4,10 @@
 * End: 09:15
 * Time Used: 20min
 # Objectives
-
-# progress
+* Read Introductory basic operations of R syntax;
+* Work through examples for use of operators;
+* Read through introduction variable names usage.
+# Progress
 * I will start from Basic R syntax
 * Tried out TASK 11
 * Read through the variables section, nothing new in particular.
