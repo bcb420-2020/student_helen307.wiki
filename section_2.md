@@ -14,7 +14,7 @@
 # Conclusion and Outlook
 * General Review of basic syntax
 # Notes and References
-Simple commands
+1. Simple commands
 * Modulo: `7 %% 2` = 1
 * Integer division: `7 %/% 2` = 3
 * Class Numeric: `a <- c(1, 2, 3, 4)`
