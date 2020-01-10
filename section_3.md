@@ -1,8 +1,8 @@
 Time Management
 * Date: 2020-01-10
 * Start: 09:40
-* End: --:--
-* Time Used: --min
+* End: 10:27
+* Time Used: 50min
 # Objectives
 * Read through notes on scalars, vectors and matrices;
 * Try out vectorized operations;
