@@ -4,6 +4,7 @@
 * End: 09:15
 * Time Used: 20min
 # Objectives
+* Spent some time to get familiarized with the indentations when taking notes.
 * Read Introductory basic operations of R syntax;
 * Work through examples for use of operators;
 * Read through introduction variable names usage.
@@ -13,7 +14,7 @@
 * Read through the variables section, nothing new in particular.
 # Conclusion and Outlook
 * General Review of basic syntax
-# Notes and References
+# Notes
 1. Simple commands
 * Modulo: `7 %% 2` = 1
 * Integer division: `7 %/% 2` = 3
@@ -28,3 +29,5 @@
 2. Variables
 * Avoid to assign to variables that are reserved.
 * Avoid repetitive naming
+# References
+* Section 6 [Basics of R syntax](https://bcb420-2020.github.io/R_basics/r-snytax.html#overview-4)
