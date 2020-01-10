@@ -12,8 +12,6 @@ Time Management
 # Notes
 1. 
 * 
-* **TASK xx**: 
-  1. 
 2. 
 * 
 # References
