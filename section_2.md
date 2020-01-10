@@ -9,7 +9,6 @@
 * I will start from Basic R syntax
 * Tried out TASK 11
 * Read through the variables section, nothing new in particular.
-1. 
 # Conclusion and Outlook
 * General Review of basic syntax
 # Notes and References
