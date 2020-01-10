@@ -1,10 +1,29 @@
 # Time Management
-* Date: 2020-01-08
-* Start: 10:00
-* End: --:--
-## objective
-1. 
-## progress
+* Date: 2020-01-10
+* Start: 08:54
+* End: 09:15
+* Time Used: 20min
+# Objectives
 
-## Conclusion and Outlook
+# progress
+* I will start from Basic R syntax
+* Tried out TASK 11
+* Read through the variables section, nothing new in particular.
+1. 
+# Conclusion and Outlook
+* General Review of basic syntax
 # Notes and References
+Simple commands
+* Modulo: `7 %% 2` = 1
+* Integer division: `7 %/% 2` = 3
+* Class Numeric: `a <- c(1, 2, 3, 4)`
+  * Last num: `lastNum <- tail(a, 1)`
+* Sampling: `num <- sample(1:20, 5)`
+* Assign & print: `(num <- sample(1:20, 5))`
+* **TASK 11**: 
+  1. check whether lastNum is less than 6 or greater than 10: `((lastNum < 6) | (lastNum > 10))`
+  2. check whether lastNum is in the interval [10, 20): `((lastNum >= 10) && (lastNum < 20))`
+  3. output TRUE if following operation produces 2
+2. Variables
+* Avoid to assign to variables that are reserved.
+* Avoid repetitive naming
