@@ -1,8 +1,8 @@
 # Time Management
 * Date: 2020
 * Start: 11:25
-* End: --:--
-* Time Used: --min
+* End: 11:40
+* Time Used: 15 min
 # Objectives
 * Read through notes on R lists
 * Read through basic operations on R lists
