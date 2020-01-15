@@ -8,8 +8,8 @@
 ## progress
 * worked through [Docker guide](https://docker-curriculum.com)
 * steps
-1. `mkdir ~/bcb420`
-2. `cd ~/bcb420`
+1. `mkdir Users/helending/Desktop/bcb420`
+2. `cd Users/helending/Desktop/bcb420`
 3. `touch Dockerfile`
 4. Used the [BCB420 dockerfile](https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile)
 5. Created image by: `docker build -t bcb420_image .`
@@ -24,5 +24,6 @@
 # Notes and References
 * Create image: `docker build [OPTIONS] PATH | URL | -`
 * Create container: `docker create [OPTIONS] IMAGE [COMMAND] [ARG...]`
+* Run Docker: `docker run -e PASSWORD=[my password] –rm -p 80:80 bcb420_image`
 * [Image upload on GitHub](https://ardalis.com/add-images-easily-to-github)
 * [Docker commands](https://docs.docker.com/engine/reference/commandline/image_build/)
