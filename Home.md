@@ -15,4 +15,5 @@ Yining Ding Page
 * [review #8 Introduction to R Plots](https://github.com/bcb420-2020/student_helen307/wiki/section_9)
 * [review #2 R coding style](https://github.com/bcb420-2020/student_helen307/wiki/section_10)
 * [review #2 Introduction to R](https://github.com/bcb420-2020/student_helen307/wiki/section_11)
+* [review Bioinformatics Basics](https://github.com/bcb420-2020/student_helen307/wiki/bioinfo_basics)
 # Insights
