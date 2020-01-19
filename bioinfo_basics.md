@@ -1,8 +1,8 @@
 # Time Management
 * Date: 2020-01-19
 * Start: 10:28
-* End: --:--
-* Time Used: --min
+* End: 11:10
+* Time Used: 40 min
 # Objectives
 * Review bioinformatics basics section.
 # Progress
@@ -17,14 +17,17 @@
   * Ambiguous
   * Unique
 * Examples
-| entities  | Abstraction | DB |
-| ------------- | ------------- | ------------- | 
-| Polymer  | 20 letter aa code  | Genbank, GenPept, RefSeq | 
-| Molecular conformation   | XYZ coordinates, matrices  | PDB | 
-| Molecular interactions  | node-edge graphs  | STRING, IntAct | 
-| Function  | Ontology, DAG  | Gene Ontology | 
-| Taxonomy  | Hierarchy  | NCBI/EBI/DDBJ/Taxon | 
-| Evolutionary relationship  | Tree  | TreeBase | 
+
+
+
+| entities | Abstraction | DB |
+| --- | --- | --- |
+| Polymer | 20 letter aa code | Genbank, GenPept, RefSeq | 
+| Molecular conformation | XYZ coordinates, matrices | PDB | 
+| Molecular interactions | node-edge graphs | STRING, IntAct | 
+| Function | Ontology, DAG | Gene Ontology | 
+| Taxonomy | Hierarchy | NCBI/EBI/DDBJ/Taxon | 
+| Evolutionary relationship | Tree | TreeBase | 
 * Structuring an abstraction
   * define labels -> unique
      * numerically controlled vocabularies
