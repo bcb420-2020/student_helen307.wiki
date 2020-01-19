@@ -15,9 +15,5 @@
 3. Headers: purpose, author, data, version info, bugs, issues
 4. Parentheses and braces
 5. Spaces: `if (){...`
-6. 
-* 
-2. 
-* 
 # References
 * Section x[Basics of R syntax](https://bcb420-2020.github.io/R_basics/r-snytax.html#overview-4)
