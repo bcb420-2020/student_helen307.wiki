@@ -24,6 +24,7 @@
 # Notes and References
 * Create image: `docker build [OPTIONS] PATH | URL | -`
 * Create container: `docker create [OPTIONS] IMAGE [COMMAND] [ARG...]`
-* Run Docker: `docker run -e PASSWORD=[my password] –rm -p 80:80 bcb420_image`
+* Run Docker: `docker run -e PASSWORD=<YOUR_PASS> -p 8787:8787 rocker/rstudio`
+  * log in with username `rstudio` with password `<YOUR_PASS>`
 * [Image upload on GitHub](https://ardalis.com/add-images-easily-to-github)
 * [Docker commands](https://docs.docker.com/engine/reference/commandline/image_build/)
