@@ -18,4 +18,5 @@ Yining Ding Page
 * [review Bioinformatics Basics](https://github.com/bcb420-2020/student_helen307/wiki/bioinfo_basics)
 * [Assignment #1](https://github.com/bcb420-2020/student_helen307/wiki/a1)
 * [Lecture notes](https://github.com/bcb420-2020/student_helen307/wiki/notes)
+* [Homework #1](https://github.com/bcb420-2020/student_helen307/wiki/hw1)
 # Insights
