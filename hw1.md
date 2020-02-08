@@ -2,7 +2,7 @@
 * Date: 2020-02-08
 * Start: 11:00
 * End: --:--
-* Time Used: --min
+* Time Used: 50min, not done yet
 # Objectives
 * Find an annotation resource
 # Questions
