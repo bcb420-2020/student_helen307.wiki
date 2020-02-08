@@ -12,6 +12,9 @@
 * Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
 * How is the data formatted and released? Does it exist in some sort of standard file format?
 * What identifiers are associated with these annotations?
+# Progress
+* Found a sequence based domain annotation: [Pfam](http://pfam.xfam.org)
+* Answer the questions, on [student wiki](https://github.com/bcb420-2020/student_helen307/wiki/Pfam)
 # Conclusion and Outlook
 * 
 # Notes
