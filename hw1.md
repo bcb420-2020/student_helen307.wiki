@@ -13,14 +13,14 @@
 * How is the data formatted and released? Does it exist in some sort of standard file format?
 * What identifiers are associated with these annotations?
 # Progress
-* Found a sequence based domain annotation: [Pfam](http://pfam.xfam.org)
-* Answer the questions, on [student wiki](https://github.com/bcb420-2020/student_helen307/wiki/Pfam)
+* Found KEGG ANNOTATION
+* Answer the questions, on [student wiki](https://github.com/bcb420-2020/student_helen307/wiki/Kegg)
+* Not very sure about the answers, will return later
 # Conclusion and Outlook
 * 
 # Notes
-1. 
-* 
-2. 
-* 
+1. Originally chose Pfam, but it only gives annotation for proteins
+2. KEGG is a little bit messy, since it is not focused fully on gene annotations. It is focused on pathway analysis
+* It does have annotations for orthologs
 # References
-* Section x[Basics of R syntax](https://bcb420-2020.github.io/R_basics/r-snytax.html#overview-4)
+[KEGG](https://www.genome.jp/kegg/annotation/)
