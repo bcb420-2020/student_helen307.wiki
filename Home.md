@@ -19,4 +19,5 @@ Yining Ding Page
 * [Assignment #1](https://github.com/bcb420-2020/student_helen307/wiki/a1)
 * [Lecture notes](https://github.com/bcb420-2020/student_helen307/wiki/notes)
 * [Homework #1](https://github.com/bcb420-2020/student_helen307/wiki/hw1)
+* [Assignment #2](https://github.com/bcb420-2020/student_helen307/wiki/a2)
 # Insights
