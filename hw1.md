@@ -1,8 +1,7 @@
 # Time Management
 * Date: 2020-02-08, 02-11
-* Start: 11:00, 14:00
-* End: --:--
-* Time Used: 50min, not done yet
+* Start: 11:00, 14:00-14:46
+* Time Used: 50min+50min
 # Objectives
 * Find an annotation resource
 # Questions
@@ -18,9 +17,10 @@
 * Not very sure about the answers, will return later
 # Conclusion and Outlook
 * Not very familiar with KEGG annotation. General understanding.
+* HW done
 # Notes
 1. Originally chose Pfam, but it only gives annotation for proteins
 2. KEGG is a little bit messy, since it is not focused fully on gene annotations. It is focused on pathway analysis
 * It does have annotations for orthologs
 # References
-[KEGG](https://www.genome.jp/kegg/annotation/)
+KEGG ANNOTATION: https://www.genome.jp/kegg/annotation/
