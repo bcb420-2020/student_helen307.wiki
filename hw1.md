@@ -1,6 +1,6 @@
 # Time Management
-* Date: 2020-02-08
-* Start: 11:00
+* Date: 2020-02-08, 02-11
+* Start: 11:00, 14:00
 * End: --:--
 * Time Used: 50min, not done yet
 # Objectives
@@ -17,7 +17,7 @@
 * Answer the questions, on [student wiki](https://github.com/bcb420-2020/student_helen307/wiki/Kegg)
 * Not very sure about the answers, will return later
 # Conclusion and Outlook
-* 
+* Not very familiar with KEGG annotation. General understanding.
 # Notes
 1. Originally chose Pfam, but it only gives annotation for proteins
 2. KEGG is a little bit messy, since it is not focused fully on gene annotations. It is focused on pathway analysis
