@@ -1,0 +1,3 @@
+# Date: 2020-02-19
+* After the first assignment, I feel like that are so many exceptions in bioinformatics. The general workflow does not suit everything, it is important to fully understand the data and be able to come up with a workflow that gives it a biological meaning which I find a bit challenging at the moment.
+* In assignment 1, there are some gene names that are duplicates, I thought it must be a 1-1 relationship, and did some extra work to try to make it one-to-one, but Ruth suggested to leave them. Those calculations may not be that useful, they may cause some trouble in later stages. So I consider this to be something I should notice, data does not have to be perfect. It need to be meaningful instead.
