@@ -5,6 +5,7 @@ Yining Ding Page
 # Journal
 * [Notes Template](https://github.com/bcb420-2020/student_helen307/wiki/template)
 * [Docker installation](https://github.com/bcb420-2020/student_helen307/wiki/section_1)
+# Review R basics
 * [section 2](https://github.com/bcb420-2020/student_helen307/wiki/section_2) - review #1 Basic R syntax
 * [review #2 R scalars and vectors](https://github.com/bcb420-2020/student_helen307/wiki/section_3)
 * [review #3 dataframes](https://github.com/bcb420-2020/student_helen307/wiki/section_4)
@@ -16,8 +17,11 @@ Yining Ding Page
 * [review #2 R coding style](https://github.com/bcb420-2020/student_helen307/wiki/section_10)
 * [review #2 Introduction to R](https://github.com/bcb420-2020/student_helen307/wiki/section_11)
 * [review Bioinformatics Basics](https://github.com/bcb420-2020/student_helen307/wiki/bioinfo_basics)
+# Assignments
 * [Assignment #1](https://github.com/bcb420-2020/student_helen307/wiki/a1)
 * [Lecture notes](https://github.com/bcb420-2020/student_helen307/wiki/notes)
-* [Homework #1](https://github.com/bcb420-2020/student_helen307/wiki/hw1)
 * [Assignment #2](https://github.com/bcb420-2020/student_helen307/wiki/a2)
+# Homeworks
+* [Homework #1](https://github.com/bcb420-2020/student_helen307/wiki/hw1)
+* [Homework #2](https://github.com/bcb420-2020/student_helen307/wiki/hw2)
 # Insights
