@@ -1,5 +1,6 @@
 # Time management
 * 2020-02-19
+* 15:00 - 4:20
 # Answers to questions on [student wiki](https://github.com/bcb420-2020/Student_Wiki/wiki)
 * Use this list: [genelist.txt](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt) as query set and run a [g:profiler](https://biit.cs.ut.ee/gprofiler/gost) enrichment analysis with the following parameters:
   * _Data sources_ : Reactome, Go biologoical process, and Wiki pathways
