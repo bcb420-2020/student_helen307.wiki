@@ -16,18 +16,30 @@
   3. **How many genes from our query are found in the above genesets?**
      |DATA SOURCE | top term | T | Q | T∩Q |
      | ------------- | ------------- | ------------- | ------------- | ------------- |
-     | Reactome | Immune response | 2286 | 423 | 280 |
-     | GO:BP | Immune system | 2146 | 323 | 217 |
+     | REAC | Immune response | 2146 | 323 | 217 |
+     |  | Adaptive Immune System | 800 | 323 | 108 |
+     |  | Innate Immune System | 1091 | 323 | 110 |
+     | GO:BP | Immune system | 2286 | 423 | 280 |
+     | | immune system process | 3214 | 423 | 305 |
+     | | regulation of immune system process | 1671 | 423 | 204 |
      | WP | TYPROBP Causal Network | 61 | 257 | 27 |
+     | | Allograft Rejection | 88 | 257 | 31 |
+     | | Microglia Pathogen Phagocytosis Pathway | 40 | 257 | 18 |
 
   4. **Change g:profiler settings to limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?**
      * Yes the results changed.
 
      |DATA SOURCE | top term | T | Q | T∩Q |
      | ------------- | ------------- | ------------- | ------------- | ------------- |
-     | Reactome | response to interferon-gamma | 196 | 423 | 48 |
-     | GO:BP | immunoregulatory interactions between a lymphoid | 181 | 323 | 47 |
+     | REAC | Immunoregulatory interactions between a Lymphoid... | 181 | 323 | 47 |
+     |  | Interferon gamma signaling | 87 | 323 | 27 |
+     |  | Antigen processing-Cross presentation | 99 | 323 | 28 |
+     | GO:BP | response to interferon-gamma | 196 | 423 | 48 |
+     | | T-cell proliferation | 192 | 423 | 47 |
+     | | cellular response to interferon-gamma | 177 | 423 | 45 |
      | WP | TYPROBP Causal Network | 61 | 257 | 27 |
+     | | Allograft Rejection | 88 | 257 | 31 |
+     | | Microglia Pathogen Phagocytosis Pathway | 40 | 257 | 18 |
 
   5. **Which of the 4 ovarian cancer expression subtypes do you think this list represents?**
      * 
