@@ -8,7 +8,6 @@ Yining Ding Page
 ## Docker
 * [Docker installation](https://github.com/bcb420-2020/student_helen307/wiki/section_1)
 ## Review R basics
-* [section 2](https://github.com/bcb420-2020/student_helen307/wiki/section_2) - review #1 Basic R syntax
 * [review #2 R scalars and vectors](https://github.com/bcb420-2020/student_helen307/wiki/section_3)
 * [review #3 dataframes](https://github.com/bcb420-2020/student_helen307/wiki/section_4)
 * [review #4 R lists](https://github.com/bcb420-2020/student_helen307/wiki/section_5)
