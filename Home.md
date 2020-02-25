@@ -3,8 +3,9 @@ Yining Ding Page
 * Name: Yining Ding
 * [link to my Student Course Repo](https://github.com/bcb420-2020/student_helen307)
 # Journal
-## Preparations
-* [Notes Template](https://github.com/bcb420-2020/student_helen307/wiki/template)
+## Plagiarism
+* [Plagiarism unit](https://github.com/bcb420-2020/student_helen307/wiki/plagiarism)
+## Docker
 * [Docker installation](https://github.com/bcb420-2020/student_helen307/wiki/section_1)
 ## Review R basics
 * [section 2](https://github.com/bcb420-2020/student_helen307/wiki/section_2) - review #1 Basic R syntax
@@ -26,5 +27,4 @@ Yining Ding Page
 ## Homeworks
 * [Homework #1](https://github.com/bcb420-2020/student_helen307/wiki/hw1)
 * [Homework #2](https://github.com/bcb420-2020/student_helen307/wiki/hw2)
-# Insights
-* [Insights!](https://github.com/bcb420-2020/student_helen307/wiki/insights)
+## Paper summary
