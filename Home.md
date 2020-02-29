@@ -21,6 +21,7 @@ Yining Ding Page
 ## Assignments
 * [Assignment #1](https://github.com/bcb420-2020/student_helen307/wiki/a1)
 * [Assignment #2](https://github.com/bcb420-2020/student_helen307/wiki/a2)
+* [Assignment #3](https://github.com/bcb420-2020/student_helen307/wiki/a3)
 ## Homeworks
 * [Homework #1](https://github.com/bcb420-2020/student_helen307/wiki/hw1)
 * [Homework #2](https://github.com/bcb420-2020/student_helen307/wiki/hw2)
