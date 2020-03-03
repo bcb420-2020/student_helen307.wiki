@@ -26,3 +26,4 @@ Yining Ding Page
 * [Homework #1](https://github.com/bcb420-2020/student_helen307/wiki/hw1)
 * [Homework #2](https://github.com/bcb420-2020/student_helen307/wiki/hw2)
 ## Paper summary
+[cytoscape](https://www.frontiersin.org/articles/10.3389/fbioe.2020.00034/full)
