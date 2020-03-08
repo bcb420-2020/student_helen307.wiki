@@ -15,7 +15,7 @@ Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer su
 * go to "RunGSEAPreranked"
 * Selected my gene sets database from 2.
 * set Collapse to "no collapse"
-* # permutation = 1000
+* number of permutation = 1000
 * max size = 200, min size = 15
 # Interpretation question
 * Explain the reasons for using each of the above parameters.
