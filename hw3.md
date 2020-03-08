@@ -17,10 +17,20 @@ Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer su
 * set Collapse to "no collapse"
 * number of permutation = 1000
 * max size = 200, min size = 15
+* After it finished running, I opened the "index.html" file, it shows the pos (Mesenchymal) and neg (Immunoreactive) along with more detailed information if I click on "Detailed enrichment results in html format".
 # Interpretation question
 * Explain the reasons for using each of the above parameters.
+  * max size = 200, min size = 15 : We set the max to 200 because it will be better for GSEA to normalize as it is not able to normalize extremely large datasets, plus it can run faster. The min is default: 15, to avoid GSEA normalizing extremely small datasets.
+  * gene set permutation = 1000: the greater the permuation number, the stabler the estimation. Therefore, I left the permutation as default.
 * What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? 
-* For each of the genesets answer the below questions:
-  * What is its pvalue, ES, NES and FDR associated with it.
-  * How many genes in its leading edge?
-  * What is the top gene associated with this geneset.
+  * HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+    * pvalue = 0.0, ES = 0.86, NES =2.61 and FDR = 0.0
+    * How many genes in its leading edge: 193
+    * top gene associated with this geneset: FBN1
+  * HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE
+    * pvalue = 0.0, ES = -0.86, NES = -2.98 and FDR = 0.0
+    * How many genes in its leading edge: 94
+    * top gene associated with this geneset: PROCR
+
+# Reference
+* GSEA permutation: http://resources.qiagenbioinformatics.com/manuals/clcgenomicsworkbench/650/Gene_set_enrichment_analysis.html
