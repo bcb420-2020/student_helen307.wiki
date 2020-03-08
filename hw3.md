@@ -13,11 +13,12 @@ Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer su
 * Downloaded [GSEA](https://www.gsea-msigdb.org/gsea/index.jsp)
 * Load my two files.
 * go to "RunGSEAPreranked"
-* Selected my gene sets database from 2.
+* Selected my gene sets database from ii)
 * set Collapse to "no collapse"
 * number of permutation = 1000
 * max size = 200, min size = 15
 * After it finished running, I opened the "index.html" file, it shows the pos (Mesenchymal) and neg (Immunoreactive) along with more detailed information if I click on "Detailed enrichment results in html format".
+* Moved the file to BCB420
 # Interpretation question
 * Explain the reasons for using each of the above parameters.
   * max size = 200, min size = 15 : We set the max to 200 because it will be better for GSEA to normalize as it is not able to normalize extremely large datasets, plus it can run faster. The min is default: 15, to avoid GSEA normalizing extremely small datasets.
