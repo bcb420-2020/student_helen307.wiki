@@ -27,4 +27,4 @@ Yining Ding Page
 * [Homework #2](https://github.com/bcb420-2020/student_helen307/wiki/hw2)
 * [Homework #3](https://github.com/bcb420-2020/student_helen307/wiki/hw3)
 ## Paper summary
-[GEO2R](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3531084/)
+[GEO2R](https://github.com/bcb420-2020/student_helen307/wiki/geo2r)
