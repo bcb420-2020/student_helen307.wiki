@@ -51,3 +51,21 @@
 * where to find Cytoscape repos and developer materials
 # Enrichment Map
 * interpret g:profiler and GSEA
+# Lecture 9
+* Pathway in depth: Reactome app, Pathway commons, String and GeneMania
+* Post analysis - transcriptome targets, miRNA
+* Enrichment map dark matter - significant genes in dataset but not appear in pathways (maybe too small, filtered out) - if highly differential -> significant
+* Enrichment map: translate enrichment results into a network
+  * GSEA, g:profiler, DAVID, ...
+  * Have their own gene sets
+  * Bader lab: gmt file
+  * Basics: each **node** is a gene set. Each **edge** is the similarity between two nodes (Jaccard, overlaps, both). The **thickness**.
+  * Control panel: **Default**, **Map.**: define a rule, **Byp.**: do not want the default visual style. Continuous mapping: maps a cont. value to an attribute size.
+  * Click on an individual/ group of nodes: y-axis: list of genes, x-axis: samples, color the samples according to class. In my case should be up- and down-regulated. Highlighted: leading edge - genes within the enrichment that come before reaching the max. Before the "max". If selected a group of geneset -> will not see the highlighted. Only works for GSEA
+* Pathway details: 
+  * [Reactome](reactome.org): associates a textbook picture, not entities. SMBL: computational format, BioPACX: pathway annotation.
+  * Cytoscape reactome app: for example, interferon singling: no way to search for the pathway, so need to go to their website and search for it yourself.
+  * wiki pathway: scientists can use it to create their own pathway
+  * File -> import -> network from public db
+  * pathway: a flow, network is not a flow
+  * GO: difficult to interpret as they do not have topological info.
