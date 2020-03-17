@@ -27,8 +27,8 @@ Yining Ding Page
 * [Homework #2](https://github.com/bcb420-2020/student_helen307/wiki/hw2)
 * [Homework #3](https://github.com/bcb420-2020/student_helen307/wiki/hw3)
 ## Paper summary
-* [GEO2R](https://github.com/bcb420-2020/student_helen307/wiki/geo2r)
-* [GEO](https://github.com/bcb420-2020/student_helen307/wiki/geo)
+* [GEO2R](https://github.com/bcb420-2020/student_helen307/wiki/geo2r) - DONE
+* [GEO](https://github.com/bcb420-2020/student_helen307/wiki/geo) - DONE
 * [PMID: 27575621](https://github.com/bcb420-2020/student_helen307/wiki/27575621)
 * [PMID: 20196867](https://github.com/bcb420-2020/student_helen307/wiki/20196867)
 * [PMID: 30379879](https://github.com/bcb420-2020/student_helen307/wiki/30379879)
