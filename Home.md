@@ -2,12 +2,12 @@ Yining Ding Page
 # My info
 * Name: Yining Ding
 * [link to my Student Course Repo](https://github.com/bcb420-2020/student_helen307)
-# Journal
+# BCB420 Journal
 ## Plagiarism
 * [Plagiarism unit](https://github.com/bcb420-2020/student_helen307/wiki/plagiarism) - DONE
-## Docker
+## Docker 
 * [Docker installation](https://github.com/bcb420-2020/student_helen307/wiki/section_1) - DONE
-## Review R basics
+## Review R Basics
 * [review #2 R scalars and vectors](https://github.com/bcb420-2020/student_helen307/wiki/section_3) - DONE
 * [review #3 dataframes](https://github.com/bcb420-2020/student_helen307/wiki/section_4) - DONE
 * [review #4 R lists](https://github.com/bcb420-2020/student_helen307/wiki/section_5) - DONE
@@ -21,7 +21,7 @@ Yining Ding Page
 ## Assignments
 * [Assignment #1](https://github.com/bcb420-2020/student_helen307/wiki/a1) - DONE
 * [Assignment #2](https://github.com/bcb420-2020/student_helen307/wiki/a2) - DONE
-* [Assignment #3](https://github.com/bcb420-2020/student_helen307/wiki/a3)
+* [Assignment #3](https://github.com/bcb420-2020/student_helen307/wiki/a3) - In Progress
   * [A3 associated lecture notes](https://github.com/bcb420-2020/student_helen307/wiki/a3_notes) - DONE
 ## Homeworks
 * [Homework #1](https://github.com/bcb420-2020/student_helen307/wiki/hw1) - DONE
@@ -34,7 +34,7 @@ Yining Ding Page
 * [Impact of outdated gene annotations on pathway enrichment analysis](https://github.com/bcb420-2020/student_helen307/wiki/27575621) - DONE
 * [TMM normalization](https://github.com/bcb420-2020/student_helen307/wiki/20196867) - DONE
 * [PMID: 30379879](https://github.com/bcb420-2020/student_helen307/wiki/30379879) - DONE
-* [EdgeR - PMID: 23975260](https://github.com/bcb420-2020/student_helen307/wiki/edger)
-* [Limma - PMID: 25605792](https://github.com/bcb420-2020/student_helen307/wiki/limma)
-* [GSEA](https://github.com/bcb420-2020/student_helen307/wiki/gsea)
-* [GSVA](https://github.com/bcb420-2020/student_helen307/wiki/gsva)
+* [EdgeR - PMID: 23975260](https://github.com/bcb420-2020/student_helen307/wiki/edger) - TODO
+* [Limma - PMID: 25605792](https://github.com/bcb420-2020/student_helen307/wiki/limma) - TODO
+* [GSEA](https://github.com/bcb420-2020/student_helen307/wiki/gsea) - TODO
+* [GSVA](https://github.com/bcb420-2020/student_helen307/wiki/gsva) - TODO
