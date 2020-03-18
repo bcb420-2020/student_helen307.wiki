@@ -31,7 +31,7 @@ Yining Ding Page
 ## Paper summary
 * [GEO2R](https://github.com/bcb420-2020/student_helen307/wiki/geo2r) - DONE
 * [GEO](https://github.com/bcb420-2020/student_helen307/wiki/geo) - DONE
-* [PMID: 27575621](https://github.com/bcb420-2020/student_helen307/wiki/27575621)
+* [Impact of outdated gene annotations on pathway enrichment analysis](https://github.com/bcb420-2020/student_helen307/wiki/27575621)
 * [PMID: 20196867](https://github.com/bcb420-2020/student_helen307/wiki/20196867)
 * [PMID: 30379879](https://github.com/bcb420-2020/student_helen307/wiki/30379879)
 * [EdgeR - PMID: 23975260](https://github.com/bcb420-2020/student_helen307/wiki/edger)
