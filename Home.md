@@ -33,7 +33,7 @@ Yining Ding Page
 * [GEO](https://github.com/bcb420-2020/student_helen307/wiki/geo) - DONE
 * [Impact of outdated gene annotations on pathway enrichment analysis](https://github.com/bcb420-2020/student_helen307/wiki/27575621) - DONE
 * [TMM normalization](https://github.com/bcb420-2020/student_helen307/wiki/20196867) - DONE
-* [PMID: 30379879](https://github.com/bcb420-2020/student_helen307/wiki/30379879)
+* [PMID: 30379879](https://github.com/bcb420-2020/student_helen307/wiki/30379879) - DONE
 * [EdgeR - PMID: 23975260](https://github.com/bcb420-2020/student_helen307/wiki/edger)
 * [Limma - PMID: 25605792](https://github.com/bcb420-2020/student_helen307/wiki/limma)
 * [GSEA](https://github.com/bcb420-2020/student_helen307/wiki/gsea)
