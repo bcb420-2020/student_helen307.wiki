@@ -37,4 +37,4 @@ Yining Ding Page
 * [EdgeR](https://github.com/bcb420-2020/student_helen307/wiki/23975260) - DONE
 * [Limma](https://github.com/bcb420-2020/student_helen307/wiki/25605792) - TODO
 * [GSEA](https://github.com/bcb420-2020/student_helen307/wiki/gsea) - DONE
-* [GSVA](https://github.com/bcb420-2020/student_helen307/wiki/gsva) - TODO
+* [GSVA](https://github.com/bcb420-2020/student_helen307/wiki/gsva) - In progress
