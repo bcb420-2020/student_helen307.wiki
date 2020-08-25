@@ -2,7 +2,7 @@
 * Name: Yining Ding (1003898446)
 * [link to my Student Course Repo](https://github.com/bcb420-2020/student_helen307)
 # RNAseq full workflow
-* [RNAseq](https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_helen307/blob/master/A2.nb.html)
+* [RNAseq](https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_helen307/blob/master/rnaseq.nb.html)
 # Journal
 ## Plagiarism
 * [Plagiarism unit](https://github.com/bcb420-2020/student_helen307/wiki/plagiarism)
